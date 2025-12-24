@@ -8,6 +8,9 @@ Create a `requirements.txt` file:
 mcp>=0.3.0
 httpx>=0.25.0
 python-dotenv>=1.0.0
+google-adk
+beautifulsoup4
+requests
 ```
 
 ## Environment Variables

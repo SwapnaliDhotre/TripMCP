@@ -6,7 +6,7 @@ async def main():
     print("starting main...")
     server_parameters = StdioServerParameters(
         command="python",
-        args=["trip-mcp-stdio-server.py"],
+        args=["server.py"],
     )
     print("Setting client...")
     async with stdio_client(server_parameters) as (read_stream, write_stream):
